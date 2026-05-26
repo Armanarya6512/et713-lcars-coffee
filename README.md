@@ -1,24 +1,16 @@
-# README
+# ET-713 Final Exam — To-Do List Tracker
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Student: Arman Arya
+Course: ET-713 Full Stack Web Development
+Professor: M. Lawrence
+Semester: Spring 2026
 
-Things you may want to cover:
+## About this app
+A Ruby on Rails CRUD application for managing tasks.
+Users can create, view, edit, and delete tasks.
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## Tech Stack
+- Ruby on Rails 8.1
+- SQLite3
+- MVC Architecture
+- RESTful Routes
